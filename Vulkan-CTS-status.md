@@ -41,9 +41,10 @@ Afterwards, follow the usual [build instructions](https://github.com/KhronosGrou
 
 # Running CTS
 
+Assuming both CTS and gfx-portability are built, one can run the suite with:
 ```
 cd <builddir>/external/vulkancts/modules/vulkan
-./deqp-vk --deqp-caselist-file=<vulkancts>/external/vulkancts/mustpass/1.0.2/vk-default.txt
+LD_LIBRARY_PATH=<portability>/target/debug/ ./deqp-vk --deqp-caselist-file=<vulkancts>/external/vulkancts/mustpass/1.0.2/vk-default.txt
 ```
 
 View the results with:
