@@ -49,6 +49,7 @@ LD_LIBRARY_PATH=<portability>/target/debug/ ./deqp-vk --deqp-caselist-file=<vulk
 
 View the results with:
 ```bash
+cp <vulkancts>/doc/testlog-stylesheet/testlog.* .
 python <vulkancts>/scripts/log/log_to_xml.py TestResults.qpa TestResults.xml
 firefox TestResults.xml
 ```
