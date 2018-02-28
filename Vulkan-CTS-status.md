@@ -1,5 +1,53 @@
-This page tracks the Conformance Test Suite coverage for the portability layer on various backends.
+# Coverage status
 
 | gfx-rs Backend | Total cases | Pass | Fail | Quality warning | Compatibility warning | Not supported | Resource error | Internal error | Timeout | Crash |
 | -------------- | -- | -- | -- | - | - | - | - | - | - | - |
-| *Vulkan* | 11 | 6  | 5  | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| *Vulkan* | 3556 | 634  | 675  | 0 | 0 | 2247 | 0 | 0 | 0 | 0 |
+
+Currently crashing on "dEQP-VK.api.device_init.create_instance_name_version".
+
+# Hooking up CTS
+
+Patch on Linux:
+```diff
+diff --git a/framework/platform/lnx/tcuLnxVulkanPlatform.cpp b/framework/platform/lnx/tcuLnxVulkanPlatform.cpp
+index 02720f68..e96ccb08 100644
+--- a/framework/platform/lnx/tcuLnxVulkanPlatform.cpp
++++ b/framework/platform/lnx/tcuLnxVulkanPlatform.cpp
+@@ -180,7 +180,7 @@ class VulkanLibrary : public vk::Library
+ {
+ public:
+        VulkanLibrary (void)
+-               : m_library     ("libvulkan.so.1")
++               : m_library     ("libportability.so")
+                , m_driver      (m_library)
+        {
+        }
+diff --git a/framework/platform/surfaceless/tcuSurfacelessPlatform.cpp b/framework/platform/surfaceless/tcuSurfacelessPlatform.cpp
+index f1fb2d51..85f4b371 100644
+--- a/framework/platform/surfaceless/tcuSurfacelessPlatform.cpp
++++ b/framework/platform/surfaceless/tcuSurfacelessPlatform.cpp
+@@ -89,7 +89,7 @@ class VulkanLibrary : public vk::Library
+ {
+ public:
+        VulkanLibrary (void)
+-               : m_library     ("libvulkan.so.1")
++               : m_library     ("libportability.so")
+                , m_driver      (m_library)
+        {
+        }
+```
+Afterwards, follow the usual [build instructions](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/README.md) of the CTS.
+
+# Running CTS
+
+```
+cd <builddir>/external/vulkancts/modules/vulkan
+./deqp-vk --deqp-caselist-file=<vulkancts>/external/vulkancts/mustpass/1.0.2/vk-default.txt
+```
+
+View the results with:
+```bash
+python <vulkancts>/scripts/log/log_to_xml.py TestResults.qpa TestResults.xml
+firefox TestResults.xml
+```
