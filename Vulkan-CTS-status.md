@@ -2,7 +2,7 @@
 
 | gfx-rs Backend | Total cases | Pass | Fail | Quality warning | Compatibility warning | Not supported | Resource error | Internal error | Timeout | Crash |
 | -------------- | -- | -- | -- | - | - | - | - | - | - | - |
-| *Vulkan* | 3556 | 634  | 675  | 0 | 0 | 2247 | 0 | 0 | 0 | 0 |
+| *Vulkan* | 3576 | 648  | 680  | 0 | 0 | 2248 | 0 | 0 | 0 | 0 |
 | *DX12* | 13 | 9  | 4  | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Currently crashing on "dEQP-VK.api.device_init.create_instance_name_version".
