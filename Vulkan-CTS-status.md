@@ -2,10 +2,10 @@
 
 | gfx-rs Backend | Total cases | Pass | Fail | Quality warning | Compatibility warning | Not supported | Resource error | Internal error | Timeout | Crash |
 | -------------- | -- | -- | -- | - | - | - | - | - | - | - |
-| *Vulkan* | 3576 | 648  | 680  | 0 | 0 | 2248 | 0 | 0 | 0 | 0 |
+| *Vulkan* | 3576 | 652  | 676  | 0 | 0 | 2248 | 0 | 0 | 0 | 0 |
 | *DX12* | 3563 | 1243 | 73  | 0 | 0 | 2247 | 0 | 0 | 0 | 0 |
 
-Currently crashing on "dEQP-VK.api.device_init.create_instance_name_version".
+Currently crashing on "dEQP-VK.api.object_management.single.buffer_view_uniform_r8g8b8a8_unorm".
 
 # Hooking up CTS
 
