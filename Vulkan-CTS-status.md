@@ -1,11 +1,4 @@
-# Coverage status
-
-| gfx-rs Backend | Total cases | Pass | Fail | Quality warning | Compatibility warning | Not supported | Resource error | Internal error | Timeout | Crash |
-| -------------- | -- | -- | -- | - | - | - | - | - | - | - |
-| *Vulkan* | 3576 | 652  | 676  | 0 | 0 | 2248 | 0 | 0 | 0 | 0 |
-| *DX12* | 3563 | 1243 | 73  | 0 | 0 | 2247 | 0 | 0 | 0 | 0 |
-
-Currently crashing on "dEQP-VK.api.object_management.single.buffer_view_uniform_r8g8b8a8_unorm".
+See our [README](https://github.com/gfx-rs/portability/blob/master/README.md) for the current CTS coverage status. Incoming PRs are expected to include the changes to the coverage, making it easy to track history.
 
 # Hooking up CTS
 
