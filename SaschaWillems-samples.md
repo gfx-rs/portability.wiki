@@ -17,6 +17,24 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Offscreen rendering|Untested|Untested|Untested|
 |CPU particle system|Untested|Untested|Untested|
 |Stencil buffer|Untested|Untested|Untested|
-||Untested|Untested|Untested|
-||Untested|Untested|Untested|
-||Untested|Untested|Untested|
+|Scene rendering|Untested|Untested|Untested|
+|Multi sampling|Untested|Untested|Untested|
+|High dynamic range|Untested|Untested|Untested|
+|Shadow mapping|Untested|Untested|Untested|
+|Cascaded shadow mapping|Untested|Untested|Untested|
+|Omnidirectional shadow mapping|Untested|Untested|Untested|
+|Run-time mip-map generation|Untested|Untested|Untested|
+|Skeletal animation|Untested|Untested|Untested|
+|Capturing screenshots|Untested|Untested|Untested|
+|Multi threaded|Untested|Untested|Untested|
+|Instancing|Untested|Untested|Untested|
+|Indirect drawing|Untested|Untested|Untested|
+|Occlusion queries|Untested|Untested|Untested|
+|Pipeline statistics|Untested|Untested|Untested|
+|PBR basics|Untested|Untested|Untested|
+|PBR image based lighting|Untested|Untested|Untested|
+|Textured PBR with IBL|Untested|Untested|Untested|
+|Deferred shading basics|Untested|Untested|Untested|
+|Deferred multi sampling|Untested|Untested|Untested|
+|Deferred shading shadow mapping|Untested|Untested|Untested|
+|Screen space ambient occlusion|Untested|Untested|Untested|
