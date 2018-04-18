@@ -1,18 +1,18 @@
 Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/Vulkan) samples for the different backends using ICD:
 
-|          | Vulkan | DX12 | Metal |
-|----------|:------:|:----:|:-----:|
-|Triangle|Untested|Untested|Untested|
-|Pipelines|Untested|Untested|Untested|
+|          | Vulkan | DX12 | Metal | Issues
+|----------|:------:|:----:|:-----:|--------|
+|Triangle|Untested|Working|Untested||
+|Pipelines|Untested|Partially Working|Untested|Wireframe not exposed by DX12|
 |Descriptor sets|Untested|Untested|Untested|
 |Dynamic uniform buffers|Untested|Untested|Untested|
 |Push constants|Untested|Untested|Untested|
 |Specialization constants|Untested|Untested|Untested|
-|Texture mapping|Untested|Untested|Untested|
-|Cube map textures|Untested|Untested|Untested|
-|Texture arrays|Untested|Untested|Untested|
-|3D textures|Untested|Untested|Untested|
-|Model rendering|Untested|Untested|Untested|
+|Texture mapping|Untested|Crashing|Untested|
+|Cube map textures|Untested|Crashing|Untested|BC formats not exposed by DX12|
+|Texture arrays|Untested|Crashing|Untested|BC formats not exposed by DX12|
+|3D textures|Untested|Crashing|Untested|
+|Model rendering|Untested|Crashing|Untested|BC formats not exposed by DX12|
 |Sub passes|Untested|Untested|Untested|
 |Offscreen rendering|Untested|Untested|Untested|
 |CPU particle system|Untested|Untested|Untested|
