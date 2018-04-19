@@ -2,6 +2,13 @@ See our [README](https://github.com/gfx-rs/portability/blob/master/README.md) fo
 
 # Hooking up CTS
 
+## ICD
+
+* Set the `VK_ICD_FILENAMES` environment variable to the path of the [manifest](https://github.com/gfx-rs/portability/blob/master/libportability-icd/portability_debug.json).
+* Override the [library path](https://github.com/gfx-rs/portability/blob/master/libportability-icd/portability_debug.json#L4) to the icd shared library.
+
+## Static library
+
 Patch on Linux:
 ```diff
 diff --git a/framework/platform/lnx/tcuLnxVulkanPlatform.cpp b/framework/platform/lnx/tcuLnxVulkanPlatform.cpp
