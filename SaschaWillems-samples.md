@@ -38,3 +38,10 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Deferred multi sampling|Untested|Untested|Untested|
 |Deferred shading shadow mapping|Untested|Untested|Untested|
 |Screen space ambient occlusion|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
+|Image Processing|Untested|Untested|Untested|
