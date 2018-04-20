@@ -19,12 +19,12 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Stencil buffer|Untested|Untested|Untested|
 |Scene rendering|Untested|Untested|Untested|
 |Multi sampling|Untested|Untested|Untested|
-|High dynamic range|Untested|Untested|Untested|
-|Shadow mapping|Untested|Untested|Untested|
+|High dynamic range|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
+|Shadow mapping|Untested|Crashing|Untested|dx12: D16_UNORM as SRV|
 |Cascaded shadow mapping|Untested|Untested|Untested|
 |Omnidirectional shadow mapping|Untested|Untested|Untested|
 |Run-time mip-map generation|Untested|Untested|Untested|
-|Skeletal animation|Untested|Untested|Untested|
+|Skeletal animation|Untested|Crashing|Untested|dx12: CopyBufferToImage BC support|
 |Capturing screenshots|Untested|Untested|Untested|
 |Multi threaded|Untested|Untested|Untested|
 |Instancing|Untested|Untested|Untested|
@@ -32,12 +32,12 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Occlusion queries|Untested|Untested|Untested|
 |Pipeline statistics|Untested|Untested|Untested|
 |PBR basics|Untested|Untested|Untested|
-|PBR image based lighting|Untested|Untested|Untested|
-|Textured PBR with IBL|Untested|Untested|Untested|
+|PBR image based lighting|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
+|Textured PBR with IBL|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
 |Deferred shading basics|Untested|Untested|Untested|
 |Deferred multi sampling|Untested|Untested|Untested|
 |Deferred shading shadow mapping|Untested|Untested|Untested|
-|Screen space ambient occlusion|Untested|Untested|Untested|
+|Screen space ambient occlusion|Untested|Crashing|Untested|dx12: D16_UNORM as SRV|
 |Image Processing|Untested|Untested|Untested|
 |GPU particle system|Untested|Untested|Untested|
 |N-body simulation|Untested|Untested|Untested|
@@ -52,14 +52,14 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Render|Untested|Untested|Untested|
 |Compute|Untested|Untested|Untested|
 |Text rendering|Untested|Untested|Untested|
-|Distance field fonts|Untested|Untested|Untested|
-|ImGui overlay|Untested|Untested|Untested|
+|Distance field fonts|Untested|Working|Untested|
+|ImGui overlay|Untested|Working|Untested|
 |Fullscreen radial blur|Untested|Untested|Untested|
 |Bloom|Untested|Untested|Untested|
 |Parallax mapping|Untested|Untested|Untested|
-|Spherical environment mapping|Untested|Untested|Untested|
+|Spherical environment mapping|Untested|Working|Untested|
 |Conservative rasterization|Untested|Untested|Untested|
 |Push descriptors|Untested|Untested|Untested|
 |Debug markers|Untested|Untested|Untested|
-|Vulkan Gears|Untested|Untested|Untested|
-|Vulkan demo scene|Untested|Untested|Untested|
+|Vulkan Gears|Untested|Working|Untested|
+|Vulkan demo scene|Untested|Working|Untested|
