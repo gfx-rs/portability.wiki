@@ -8,18 +8,18 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Dynamic uniform buffers|Untested|Untested|Untested|
 |Push constants|Untested|Untested|Untested|
 |Specialization constants|Untested|Working|Untested|
-|Texture mapping|Untested|Crashing|Untested|
-|Cube map textures|Untested|Crashing|Untested|BC formats not exposed by DX12|
-|Texture arrays|Untested|Crashing|Untested|BC formats not exposed by DX12|
+|Texture mapping|Untested|Working|Untested|
+|Cube map textures|Untested|Crashing|Untested|dx12: BC formats support|
+|Texture arrays|Untested|Crashing|Untested|dx12: BC formats support|
 |3D textures|Untested|Crashing|Untested|
-|Model rendering|Untested|Crashing|Untested|BC formats not exposed by DX12|
+|Model rendering|Untested|Crashing|Untested|dx12: BC formats support|
 |Sub passes|Untested|Untested|Untested|
 |Offscreen rendering|Untested|Untested|Untested|
 |CPU particle system|Untested|Untested|Untested|
 |Stencil buffer|Untested|Untested|Untested|
 |Scene rendering|Untested|Untested|Untested|
 |Multi sampling|Untested|Untested|Untested|
-|High dynamic range|Untested|Partially Working|Untested|dx12: Aliasing?|
+|High dynamic range|Untested|Working|Untested|
 |Shadow mapping|Untested|Crashing|Untested|dx12: Dynamic depth bias|
 |Cascaded shadow mapping|Untested|Working|Untested|
 |Omnidirectional shadow mapping|Untested|Working|Untested|
