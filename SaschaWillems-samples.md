@@ -3,11 +3,11 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |          | Vulkan | DX12 | Metal | Issues
 |----------|:------:|:----:|:-----:|--------|
 |Triangle|Untested|Working|Untested||
-|Pipelines|Untested|Partially Working|Untested|Wireframe not exposed by DX12|
+|Pipelines|Untested|Working|Untested|
 |Descriptor sets|Untested|Untested|Untested|
 |Dynamic uniform buffers|Untested|Untested|Untested|
 |Push constants|Untested|Untested|Untested|
-|Specialization constants|Untested|Untested|Untested|
+|Specialization constants|Untested|Working|Untested|
 |Texture mapping|Untested|Crashing|Untested|
 |Cube map textures|Untested|Crashing|Untested|BC formats not exposed by DX12|
 |Texture arrays|Untested|Crashing|Untested|BC formats not exposed by DX12|
@@ -19,10 +19,10 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Stencil buffer|Untested|Untested|Untested|
 |Scene rendering|Untested|Untested|Untested|
 |Multi sampling|Untested|Untested|Untested|
-|High dynamic range|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
-|Shadow mapping|Untested|Crashing|Untested|dx12: D16_UNORM as SRV|
-|Cascaded shadow mapping|Untested|Untested|Untested|
-|Omnidirectional shadow mapping|Untested|Untested|Untested|
+|High dynamic range|Untested|Partially Working|Untested|dx12: Aliasing?|
+|Shadow mapping|Untested|Crashing|Untested|dx12: Dynamic depth bias|
+|Cascaded shadow mapping|Untested|Working|Untested|
+|Omnidirectional shadow mapping|Untested|Working|Untested|
 |Run-time mip-map generation|Untested|Untested|Untested|
 |Skeletal animation|Untested|Crashing|Untested|dx12: CopyBufferToImage BC support|
 |Capturing screenshots|Untested|Untested|Untested|
@@ -31,13 +31,13 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Indirect drawing|Untested|Untested|Untested|
 |Occlusion queries|Untested|Untested|Untested|
 |Pipeline statistics|Untested|Untested|Untested|
-|PBR basics|Untested|Untested|Untested|
-|PBR image based lighting|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
-|Textured PBR with IBL|Untested|Crashing|Untested|dx12: Assert in CopyBufferToImage|
+|PBR basics|Untested|Working|Untested|
+|PBR image based lighting|Untested|Partially Working|Untested|dx12: Small blue lines in the skybox|
+|Textured PBR with IBL|Untested|Partially Working|Untested|dx12: Small blue lines in the skybox|
 |Deferred shading basics|Untested|Untested|Untested|
 |Deferred multi sampling|Untested|Untested|Untested|
 |Deferred shading shadow mapping|Untested|Untested|Untested|
-|Screen space ambient occlusion|Untested|Crashing|Untested|dx12: D16_UNORM as SRV|
+|Screen space ambient occlusion|Untested|Working|Untested|
 |Image Processing|Untested|Untested|Untested|
 |GPU particle system|Untested|Untested|Untested|
 |N-body simulation|Untested|Untested|Untested|
@@ -54,9 +54,9 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Text rendering|Untested|Untested|Untested|
 |Distance field fonts|Untested|Working|Untested|
 |ImGui overlay|Untested|Working|Untested|
-|Fullscreen radial blur|Untested|Untested|Untested|
-|Bloom|Untested|Untested|Untested|
-|Parallax mapping|Untested|Untested|Untested|
+|Fullscreen radial blur|Untested|Working|Untested|
+|Bloom|Untested|Working|Untested|
+|Parallax mapping|Untested|Working|Untested|
 |Spherical environment mapping|Untested|Working|Untested|
 |Conservative rasterization|Untested|Untested|Untested|
 |Push descriptors|Untested|Untested|Untested|
