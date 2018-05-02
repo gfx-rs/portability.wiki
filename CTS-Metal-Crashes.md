@@ -1,14 +1,14 @@
 Here is a rough list of tests that represent areas where we either hit an `unimplemented` path, or a Metal validation error. These need to be investigated (and preferably fixed) as the first priority so that the CTS run is not blocked.
 
-- [ ] dEQP-VK.api.info.image_format_properties.1d.optimal.r8g8b8a8_unorm
-- [ ] dEQP-VK.api.info.image_format_properties.2d.optimal.r8_unorm
-- [ ] dEQP-VK.api.buffer_view.access.suballocation.buffer_view_memory_test_complete
+- [X] dEQP-VK.api.info.image_format_properties.1d.optimal.r8g8b8a8_unorm
+- [X] dEQP-VK.api.info.image_format_properties.2d.optimal.r8_unorm
+- [X] dEQP-VK.api.buffer_view.access.suballocation.buffer_view_memory_test_complete
 - [ ] dEQP-VK.api.command_buffers.record_simul_use_secondary_one_primary
 - [ ] dEQP-VK.api.fill_and_update_buffer.suballocation.fill_buffer_whole
 - [ ] dEQP-VK.api.descriptor_pool.repeated_reset_short
-- [ ] dEQP-VK.api.null_handle.destroy_command_pool
-- [ ] dEQP-VK.api.null_handle.destroy_device
-- [ ] dEQP-VK.api.null_handle.free_command_buffers
+- [X] dEQP-VK.api.null_handle.destroy_command_pool
+- [X] dEQP-VK.api.null_handle.destroy_device
+- [X] dEQP-VK.api.null_handle.free_command_buffers
 - [ ] dEQP-VK.api.granularity.single.r8_unorm
 - [ ] dEQP-VK.api.external.semaphore.sync_fd.info
 - [ ] dEQP-VK.api.descriptor_set.descriptor_set_layout_lifetime.graphics
