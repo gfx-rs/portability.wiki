@@ -20,14 +20,14 @@ Here is a rough list of tests that represent areas where we either hit an `unimp
 - [X] dEQP-VK.spirv_assembly.instruction.compute.localsize.literal_localsize
 - [ ] dEQP-VK.renderpass.suballocation.simple.depth_stencil
 - [ ] dEQP-VK.ubo.2_level_array.std140.row_major_mat2x3.vertex
-- [ ] dEQP-VK.ubo.single_basic_type.std140.bvec3.vertex
+- [X] dEQP-VK.ubo.single_basic_type.std140.bvec3.vertex
 - [ ] dEQP-VK.ubo.single_struct.per_block_buffer.std140_instance_array_vertex
 - [ ] dEQP-VK.ubo.instance_array_basic_type.std140.float.vertex
 - [ ] dEQP-VK.dynamic_state.vp_state.viewport
-- [ ] dEQP-VK.ssbo.layout.single_basic_type.std140.lowp_float
+- [X] dEQP-VK.ssbo.layout.single_basic_type.std140.lowp_float
 - [ ] dEQP-VK.query_pool.occlusion_query.basic_conservative
 - [ ] dEQP-VK.draw.simple_draw.simple_draw_triangle_list
-- [ ] dEQP-VK.image.store.with_format.1d.r32g32b32a32_sfloat
+- [X] dEQP-VK.image.store.with_format.1d.r32g32b32a32_sfloat
 - [ ] dEQP-VK.synchronization.basic.fence.empty_submit
 - [ ] dEQP-VK.synchronization.basic.semaphore.one_queue
 - [ ] dEQP-VK.clipping.clip_volume.inside.triangle_fan
