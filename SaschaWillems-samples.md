@@ -18,7 +18,7 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |CPU particle system|Untested|Untested|Untested|
 |Stencil buffer|Untested|Untested|Untested|
 |Scene rendering|Untested|Untested|Untested|
-|Multi sampling|Untested|Untested|Untested|
+|Multi sampling|Untested|Working|Untested|
 |High dynamic range|Untested|Working|Untested|
 |Shadow mapping|Untested|Crashing|Untested|dx12: Dynamic depth bias|
 |Cascaded shadow mapping|Untested|Working|Untested|
