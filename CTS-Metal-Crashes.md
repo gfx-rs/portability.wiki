@@ -17,7 +17,7 @@ Here is a rough list of tests that represent areas where we either hit an `unimp
 - [ ] dEQP-VK.pipeline.stencil.format.d24_unorm_s8_uint.states.fail_keep.pass_keep.dfail_keep.comp_never
 - [ ] dEQP-VK.binding_model.shader_access.primary_cmd_buf.sampler_mutable.no_access.single_descriptor.1d
 - [ ] dEQP-VK.binding_model.shader_access.primary_cmd_buf.uniform_buffer.vertex.descriptor_array.offset_view_zero
-- [ ] dEQP-VK.spirv_assembly.instruction.compute.localsize.literal_localsize
+- [X] dEQP-VK.spirv_assembly.instruction.compute.localsize.literal_localsize
 - [ ] dEQP-VK.renderpass.suballocation.simple.depth_stencil
 - [ ] dEQP-VK.ubo.2_level_array.std140.row_major_mat2x3.vertex
 - [ ] dEQP-VK.ubo.single_basic_type.std140.bvec3.vertex
