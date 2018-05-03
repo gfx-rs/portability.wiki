@@ -9,34 +9,34 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Push constants|Untested|Untested|Untested|
 |Specialization constants|Untested|Working|Untested|
 |Texture mapping|Untested|Working|Untested|
-|Cube map textures|Untested|Crashing|Untested|dx12: BC formats support|
-|Texture arrays|Untested|Crashing|Untested|dx12: BC formats support|
+|Cube map textures|Untested|Working|Untested|
+|Texture arrays|Untested|Partially Working|Untested|dx12: matrix order issue|
 |3D textures|Untested|Crashing|Untested|
-|Model rendering|Untested|Crashing|Untested|dx12: BC formats support|
+|Model rendering|Untested|Working|Untested|
 |Sub passes|Untested|Untested|Untested|
-|Offscreen rendering|Untested|Untested|Untested|
+|Offscreen rendering|Untested|Working|Untested|
 |CPU particle system|Untested|Untested|Untested|
-|Stencil buffer|Untested|Untested|Untested|
-|Scene rendering|Untested|Untested|Untested|
+|Stencil buffer|Untested|Crashing|Untested|
+|Scene rendering|Untested|Working|Untested|
 |Multi sampling|Untested|Working|Untested|
 |High dynamic range|Untested|Working|Untested|
 |Shadow mapping|Untested|Crashing|Untested|dx12: Dynamic depth bias|
 |Cascaded shadow mapping|Untested|Working|Untested|
 |Omnidirectional shadow mapping|Untested|Working|Untested|
 |Run-time mip-map generation|Untested|Untested|Untested|
-|Skeletal animation|Untested|Crashing|Untested|dx12: CopyBufferToImage BC support|
+|Skeletal animation|Untested|Working|Untested|
 |Capturing screenshots|Untested|Untested|Untested|
 |Multi threaded|Untested|Untested|Untested|
 |Instancing|Untested|Untested|Untested|
-|Indirect drawing|Untested|Untested|Untested|
+|Indirect drawing|Untested|Crashing|Untested|
 |Occlusion queries|Untested|Untested|Untested|
 |Pipeline statistics|Untested|Untested|Untested|
 |PBR basics|Untested|Working|Untested|
-|PBR image based lighting|Untested|Partially Working|Untested|dx12: Small blue lines in the skybox|
-|Textured PBR with IBL|Untested|Partially Working|Untested|dx12: Small blue lines in the skybox|
-|Deferred shading basics|Untested|Untested|Untested|
-|Deferred multi sampling|Untested|Untested|Untested|
-|Deferred shading shadow mapping|Untested|Untested|Untested|
+|PBR image based lighting|Untested|Working|Untested|
+|Textured PBR with IBL|Untested|Working|Untested|
+|Deferred shading basics|Untested|Working|Untested|
+|Deferred multi sampling|Untested|Crashing|Untested|
+|Deferred shading shadow mapping|Untested|Crashing|Untested|
 |Screen space ambient occlusion|Untested|Working|Untested|
 |Image Processing|Untested|Untested|Untested|
 |GPU particle system|Untested|Untested|Untested|
