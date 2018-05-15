@@ -2,18 +2,9 @@ See our [README](https://github.com/gfx-rs/portability/blob/master/README.md) fo
 
 # Hooking up CTS
 
-Note: CTS has to be built for the same platform as gfx-portability!
-When building for windows, Rust default target is x64. Matching CTS solution can be generated with
-```bash
-git clone https://github.com/KhronosGroup/VK-GL-CTS
-cd VK-GL-CTS
-mkdir build
-cd build
-cmake .. -DCMAKE_GENERATOR_PLATFORM=x64
-```
-
 ## ICD
 
+* On Windows, build with `--target i686-pc-windows-msvc` to match the platform of the CTS
 * Set the `VK_ICD_FILENAMES` environment variable to the path of the [manifest](https://github.com/gfx-rs/portability/blob/master/libportability-icd/portability_debug.json).
 * Override the [library path](https://github.com/gfx-rs/portability/blob/master/libportability-icd/portability_debug.json#L4) to the icd shared library.
 
