@@ -23,7 +23,7 @@ Coverage status of the [SaschaWillems/Vulkan](https://github.com/SaschaWillems/V
 |Shadow mapping|Untested|Crashing|Untested|dx12: Dynamic depth bias|
 |Cascaded shadow mapping|Untested|Working|Untested|
 |Omnidirectional shadow mapping|Untested|Working|Untested|
-|Run-time mip-map generation|Untested|Untested|Untested|
+|Run-time mip-map generation|Untested|Working|Untested|
 |Skeletal animation|Untested|Working|Untested|
 |Capturing screenshots|Untested|Untested|Untested|
 |Multi threaded|Untested|Untested|Untested|
