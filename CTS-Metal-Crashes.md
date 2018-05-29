@@ -26,12 +26,12 @@ Here is a rough list of tests that represent areas where we either hit an `unimp
 - [ ] dEQP-VK.dynamic_state.vp_state.viewport
 - [X] dEQP-VK.ssbo.layout.single_basic_type.std140.lowp_float
 - [ ] dEQP-VK.query_pool.occlusion_query.basic_conservative
-- [ ] dEQP-VK.draw.simple_draw.simple_draw_triangle_list
+- [x] dEQP-VK.draw.simple_draw.simple_draw_triangle_list
 - [X] dEQP-VK.image.store.with_format.1d.r32g32b32a32_sfloat
 - [ ] dEQP-VK.synchronization.basic.fence.empty_submit
 - [ ] dEQP-VK.synchronization.basic.semaphore.one_queue
 - [ ] dEQP-VK.clipping.clip_volume.inside.triangle_fan
-- [ ] dEQP-VK.texture.filtering.2d.formats.r8g8b8a8_unorm.nearest 
+- [x] dEQP-VK.texture.filtering.2d.formats.r8g8b8a8_unorm.nearest 
 
 How to test and run:
   1. get this project to build with `make`
