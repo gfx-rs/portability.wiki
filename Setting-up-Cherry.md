@@ -23,10 +23,6 @@ In order to run any test you must select a device to use by clicking on the devi
 
 ![selected](cherry-selected.png)
 
-Cherry comes with a default device which is configured to run the CTS according to the previous instructions, but you might have to configure the device to point to the CTS binaries we built earlier, depending on your setup:
-
-![device](cherry-device.png)
-
 Selecting the tests to run is done by exploring the tree of tests (only dEQP-VK!) and selecting them.
 **NOTE**: There are over 300000 tests in total, and running them all can take quite some time, make sure to test only what you need.
 
