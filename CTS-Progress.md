@@ -1,8 +1,14 @@
 dEQP-VK:
 - api: WIP
+  - copy_and_blit
+    - (Metal) depth copies are wrong: [#2090](https://github.com/gfx-rs/gfx/issues/2090)
+    - (Metal) format re-interpretation doesn't work: [#2026](https://github.com/gfx-rs/gfx/issues/2026)
+    - (Metal) color blits and mipmap generation are green :tada: 
 - draw: WIP
   - (Metal, D3D12) triangle fans
-  - (Metal) inverted depth ranges
-- texture: WIP
-  - (Metal) lod selection: [#2080](https://github.com/gfx-rs/gfx/issues/2080)
-  - (Metal) buffer strides: [#2077](https://github.com/gfx-rs/gfx/issues/2077)
+  - (Metal) inverted depth ranges: [#2092](https://github.com/gfx-rs/gfx/issues/2092)
+- texture:
+  - filtering:
+    - (Metal) max_lod fails
+    - (Metal) buffer strides: [#2077](https://github.com/gfx-rs/gfx/issues/2077)
+  - (Metal) shadow is green :tada: 
